@@ -1,0 +1,6 @@
+#!/bin/bash
+for char in {a...z}
+do
+    mv ./files/${char}* ./${char}/ 2>/dev/null
+    mv ./files/${char^^}* ./${char}/ 2>/dev/null
+done
